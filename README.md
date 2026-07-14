@@ -68,6 +68,6 @@ Add screenshots after publishing:
 
 ## 👨‍💻 Author
 
-Built by **`<Puneet>`{=html}**
+Built by **`<Puneet>`**
 
 If you like this project, please give it a ⭐ on GitHub.
